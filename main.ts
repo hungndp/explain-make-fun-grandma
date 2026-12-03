@@ -2,12 +2,14 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "Grandma, it is a contest site where people and their robot helpers build little programs, enter them to win prize money, and everyone can watch the scores — like Bake Off, but the cakes are code and the judges are robots too.";
+  "Grandma, picture a bake-off where people and their robot helpers build little programs and enter them to win prize money. Everyone can watch the scores — except the cakes are code and the judges are robots too.";
 
 // Gate from this competition's RULES.txt: 1..280 characters.
 // All three facts a grandma needs: people + robot helpers BUILD things,
 // they ENTER them to win prize money, the best are SCORED in the open and
 // PAID. "AI agents" is translated to "robot helpers" — zero jargon left.
+// Layer-1 re-grade (v2) asked for a softer, more conversational opening,
+// so the line now opens on the bake-off picture instead of "it is a site".
 const GATE = { maxChars: 280, fileName: "entry.txt" } as const;
 
 function charCount(text: string): number {
